@@ -46,7 +46,7 @@ export default function SpamDetector() {
     setLoading(true);
 
     try {
-      const res = await fetch("http://email-detecting-ai/predict", {
+      const res = await fetch("https://email-detecting-ai.vercel.app/predict", {
         method: "POST",
         headers: {
           "Content-Type": "application/json"
